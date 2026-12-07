@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Runtime Neo</title>
+    <link rel="stylesheet" href="runtime.css" />
+    <script defer src="setup.js"></script>
+    <script defer src="levels.js"></script>
+    <script defer src="scenery.js"></script>
+    <script defer src="student.js"></script>
+    <script defer src="main.js"></script>
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>Runtime Neo</h1>
+        <a href="../../portfolio.html">Back to portfolio</a>
+      </header>
+      <p id="controls">
+        Jump <kbd>↑</kbd> or <kbd>W</kbd>
+        <span>Duck <kbd>↓</kbd> or <kbd>S</kbd></span>
+        <span>Shoot <kbd>Space</kbd></span>
+      </p>
+      <p id="game-status" role="status">Loading game…</p>
+      <canvas id="gameCanvas" width="1400" height="430" aria-describedby="controls">
+        Runtime Neo requires a browser that supports canvas.
+      </canvas>
+    </main>
+    <div hidden>
+      <img id="player" src="images/halle.png" alt="" />
+      <img id="projectile" src="images/projectile.png" alt="" />
+      <img id="basicPlatform" src="images/interactable/basicPlatform.png" alt="" />
+      <img id="spikes" src="images/interactable/spikes.png" alt="" />
+      <img id="bug" src="images/interactable/bug.png" alt="" />
+      <img id="healthUp" src="images/interactable/healthUp.png" alt="" />
+      <img id="flag" src="images/interactable/flag.png" alt="" />
+      <img id="moon" src="images/backgrounds/moon.png" alt="" />
+      <img id="building" src="images/backgrounds/building.png" alt="" />
+      <img id="lamp" src="images/backgrounds/lamp.png" alt="" />
+    </div>
+  </body>
+</html>

@@ -3,6 +3,7 @@
     {"name":"platformer","title":"Platformer","description":"A cannon - dodging, collectible - grabbing adventure game for Halleb0t","date":"Tuesday, July 10, 2018"},
     {"name":"circularity","title":"Circularity","description":"A motion poem using random number generation and velocity applied to circle shapes...","date":"Wednesday, July 11, 2018"},
     {"name":"runtime","title":"Runtime","description":"A side-scroller game featuring our own HalleBot!","date":"Wednesday, July 11, 2018"},
+    {"name":"runtime-neo","title":"Runtime Neo","description":"Guide Hallebot through three levels in a side-scrolling platformer.","date":"Monday, December 7, 2026"},
     {"name":"billypedia","title":"Billypedia","description":"Gettin' jiggy with jQuery and Billy Higgins","date":"Tuesday, November 13, 2018"},
     {"name":"matchy","title":"Matchy","description":"A social network for Animals","date":"Wednesday, November 14, 2018"},
     {"name":"function-master","title":"Function Master","description":"Learn to Master the art of the Function","date":"Thursday, November 20, 2018"},
@@ -20,4 +21,3 @@
     {"name":"scratch-pad-loops","title":"Scratch Pad Loops","description":"Reviewing and practicing using loops to iterate over Arrays and Objects","date":"Thursday, February 21, 2019"},
     {"name":"let-s-get-functional","title":"Let S Get Functional","description":"An exercise in problem solving in the functional idiom","date":"Friday, March 22, 2019"}]
 }
-    
