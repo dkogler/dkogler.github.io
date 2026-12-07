@@ -1,0 +1,6 @@
+[submodule "iot-projects/catchServer"]
+	path = iot-projects/catchServer
+	url = https://github.com/OperationSpark/catchServer.git
+[submodule "iot-projects/purple-interface"]
+	path = iot-projects/purple-interface
+	url = https://github.com/OperationSpark/purple-interface.git
